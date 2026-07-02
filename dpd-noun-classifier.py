@@ -3,7 +3,7 @@
 Extract Pāli nouns from DPD SQLite and assign rough declension classes.
 
 Usage:
-    python extract_dpd_nouns_verbose.py /path/to/dpd.db
+    python dpd-noun-classifier.py /path/to/dpd.db
 """
 
 import sqlite3
